@@ -16,6 +16,19 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+### Lets Step (`artifacts/lets-step`)
+- **Type**: React + Vite web app
+- **Preview path**: `/`
+- **Description**: Modern e-commerce shoe website with hero, product grid (6 shoes), cart drawer with localStorage persistence, about section, and footer.
+- **Theme**: Black, white, and orange with Google Fonts (Bebas Neue + Poppins)
+
+### API Server (`artifacts/api-server`)
+- **Type**: Express API
+- **Preview path**: `/api`
+- **Description**: Shared Express 5 backend for the workspace.
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages
